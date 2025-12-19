@@ -6,7 +6,7 @@
   name="crazydog_urdf">
   <mujoco>
   <compiler
-    meshdir="/home/csl/robot_model/crazydog_urdf/meshes"
+    meshdir="../meshes"
     balanceinertia="true"
     discardvisual="false" />
   </mujoco>
